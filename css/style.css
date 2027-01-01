@@ -1,0 +1,267 @@
+body {
+    background-color: #fff;
+}
+
+.app-shell {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+    flex: 0 0 230px;
+    width: 230px;
+    height: 100vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 10px 12px;
+    background-color: #212529;
+    color: #fff;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 6px 6px 14px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, .15);
+    color: #fff;
+    font-size: 1.15rem;
+    text-decoration: none;
+}
+
+.sidebar-brand:hover {
+    color: #fff;
+}
+
+.brand-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 27px;
+    height: 27px;
+    border-radius: 6px;
+    background-color: #fff;
+    color: #212529;
+    font-size: 1.1rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.sidebar-nav {
+    flex: 1 1 auto;
+    margin-bottom: 0;
+}
+
+.sidebar-nav .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 3px;
+    padding: 7px 10px;
+    border-radius: 5px;
+    color: #dee2e6;
+    font-size: .9rem;
+}
+
+.sidebar-nav .nav-link i {
+    width: 16px;
+    font-size: .95rem;
+    text-align: center;
+}
+
+.sidebar-nav .nav-link:hover {
+    background-color: rgba(255, 255, 255, .08);
+    color: #fff;
+}
+
+.sidebar-nav .nav-link.active {
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+.sidebar-footer {
+    padding-top: 8px;
+}
+
+.user-menu {
+    width: 76%;
+    margin: 0 0 6px 4px;
+    padding: 6px 0;
+    border-radius: 4px;
+    background-color: #2b3035;
+}
+
+.user-menu a {
+    display: block;
+    padding: 6px 12px;
+    color: #dee2e6;
+    font-size: .8rem;
+    text-decoration: none;
+}
+
+.user-menu a:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, .06);
+}
+
+.sidebar-user {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(255, 255, 255, .15);
+    color: #fff;
+    font-size: .8rem;
+    font-weight: 600;
+}
+
+.sidebar-user .avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f39c12, #8e44ad);
+    color: #fff;
+    font-size: .85rem;
+}
+
+.content {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 84px 32px 40px;
+}
+
+.content-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Карточка товара (Главная, Категория 1) */
+.product-card {
+    max-width: 270px;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+
+.product-card .card-header {
+    padding: .55rem .75rem;
+    background-color: #f8f9fa;
+    color: #212529;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.product-card .card-body {
+    padding: 1rem 1.25rem 1.25rem;
+}
+
+.product-card .price {
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.product-card .card-text {
+    color: #495057;
+    font-size: .72rem;
+    line-height: 1.45;
+}
+
+.product-card .btn {
+    padding: .35rem .75rem;
+    font-size: .9rem;
+}
+
+/* Каталог */
+.catalog-inner {
+    max-width: 860px;
+}
+
+.catalog-card {
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.catalog-card .card-img-top {
+    display: block;
+    width: 100%;
+    height: 225px;
+}
+
+.catalog-card .card-body {
+    padding: 1rem 1.15rem 1.15rem;
+}
+
+.catalog-card .card-text {
+    color: #495057;
+    font-size: .82rem;
+    line-height: 1.5;
+}
+
+.catalog-card .btn {
+    padding: .28rem .6rem;
+    font-size: .78rem;
+}
+
+.catalog-card small {
+    font-size: .75rem;
+}
+
+/* Контакты */
+.contacts-inner {
+    max-width: 900px;
+}
+
+.contact-card {
+    border: 1px solid #dee2e6;
+    border-radius: .5rem;
+    background-color: #fff;
+}
+
+.contact-card .card-body {
+    padding: 1rem 1.05rem 1.1rem;
+}
+
+.contact-card .form-label {
+    margin-bottom: .35rem;
+    font-size: .78rem;
+    font-weight: 600;
+}
+
+.contact-card .form-control,
+.contact-card .input-group-text {
+    font-size: .82rem;
+}
+
+.contact-card .form-control {
+    padding: .35rem .6rem;
+}
+
+.contact-card .input-group-text {
+    padding: .3rem .6rem;
+    background-color: #e9ecef;
+    color: #495057;
+    font-weight: 600;
+}
+
+.contact-card .btn {
+    padding: .35rem 1rem;
+    font-size: .82rem;
+}
+
+.contact-text {
+    color: #212529;
+    font-size: .82rem;
+    line-height: 1.55;
+}
+
+.contact-text p {
+    margin-bottom: 1rem;
+}
